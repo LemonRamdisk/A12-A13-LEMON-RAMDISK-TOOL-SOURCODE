@@ -15,9 +15,13 @@ Built for developers and authorized device-service professionals who want a cust
 # 📱 SUPPORT
 
 ✅ A12 Devices
+
 ✅ A13 Devices
+
 ✅ Multiple iOS Versions
+
 ✅ Hello Screen Workflow
+
 ✅ Passcode Workflow
 
 ---
@@ -29,12 +33,19 @@ Built for developers and authorized device-service professionals who want a cust
 **Hello Bypass does NOT require changing the device Serial Number.**
 
 ✅ No SN Change
+
 ✅ Camera
+
 ✅ Face ID
+
 ✅ Untethered
+
 ✅ OTA Block
+
 ✅ iCloud Services
+
 ✅ FaceTime
+
 ✅ iMessage
 
 ---
@@ -46,13 +57,21 @@ LEMON RAMDISK TOOL also provides an A12/A13 Passcode workflow with supported cel
 ### Features
 
 ✅ Signal Support
+
 ✅ No Serial Number Change
+
 ✅ Camera
+
 ✅ Face ID
+
 ✅ Untethered Workflow
+
 ✅ OTA Block
+
 ✅ iCloud
+
 ✅ FaceTime
+
 ✅ iMessage
 
 > Feature availability can depend on the device model, iOS version, configuration, and supported workflow.
@@ -100,14 +119,23 @@ Contact me in telegram https://t.me/Trustyouactivator for the price.
 Source-code customers can customize:
 
 ✅ Tool name
+
 ✅ Logo
+
 ✅ UI
+
 ✅ API
+
 ✅ Server
+
 ✅ License system
+
 ✅ Resource hosting
+
 ✅ Download system
+
 ✅ Logs
+
 ✅ Configuration
 
 Create your own professional branded solution based on the LEMON RAMDISK framework.
